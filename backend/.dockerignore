@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log*
+
+# Local secrets must never be baked into an image
+.env
+.env.*
+!.env.example
+
+# Generated inside the image by `prisma generate`
+src/generated
+
+.git
+.gitignore
+Dockerfile
+.dockerignore
+API_DOCS.md

@@ -9,9 +9,9 @@ const prisma = new PrismaClient({ adapter });
 // Database initialization lives here, separate from HTTP server startup.
 export const connectDatabase = async () => {
   await prisma.$connect();
+  await prisma.$queryRaw`SELECT 1`;
   console.log("✅ Database connected");
 };
-
 export const disconnectDatabase = async () => {
   await prisma.$disconnect();
 };
